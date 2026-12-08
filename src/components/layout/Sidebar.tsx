@@ -45,10 +45,10 @@ export function Sidebar({
       <div className="flex h-16 items-center justify-between border-b border-border px-5">
         <div className="flex items-center gap-2.5">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary font-heading text-base font-bold text-white">
-            J
+            T
           </div>
           <div>
-            <p className="font-heading text-sm font-bold text-ink">Jeenora AI — Admin</p>
+            <p className="font-heading text-sm font-bold text-ink">Testing AI — Admin</p>
             <p className="text-[11px] font-medium text-muted">Control Room</p>
           </div>
         </div>

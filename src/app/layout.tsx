@@ -18,7 +18,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Jeenora AI — Admin',
+  title: 'Testing AI — Admin',
   description: 'Platform management, tenant quotas, and background job monitor'
 };
 

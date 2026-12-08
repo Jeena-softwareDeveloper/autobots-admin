@@ -74,7 +74,7 @@ function normalizeAxiosError(error: AxiosError<ApiErrorResponse>): ApiClientErro
   const message =
     serverError?.message ??
     (statusCode === 0
-      ? 'Unable to connect to Jeenora API server.'
+      ? 'Unable to connect to Testing API server.'
       : error.message);
 
   return new ApiClientError(statusCode, code, message, serverError?.details);

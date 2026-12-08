@@ -120,10 +120,10 @@ export default function AdminLoginPage(): React.JSX.Element {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center">
           <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary font-heading text-xl font-bold text-white">
-            J
+            T
           </div>
           <h1 className="font-heading text-2xl font-bold text-ink">
-            Jeenora AI — Admin
+            Testing AI — Admin
           </h1>
           <p className="mt-1 text-sm text-secondary">
             Platform Control Room & Quota Governance
