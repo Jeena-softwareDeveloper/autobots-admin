@@ -123,7 +123,7 @@ export default function AdminLoginPage(): React.JSX.Element {
             T
           </div>
           <h1 className="font-heading text-2xl font-bold text-ink">
-            Testing AI — Admin
+            Jeenora AI — Admin
           </h1>
           <p className="mt-1 text-sm text-secondary">
             Platform Control Room & Quota Governance

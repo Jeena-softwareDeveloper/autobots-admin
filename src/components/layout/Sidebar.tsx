@@ -48,7 +48,7 @@ export function Sidebar({
             T
           </div>
           <div>
-            <p className="font-heading text-sm font-bold text-ink">Testing AI — Admin</p>
+            <p className="font-heading text-sm font-bold text-ink">Jeenora AI — Admin</p>
             <p className="text-[11px] font-medium text-muted">Control Room</p>
           </div>
         </div>
